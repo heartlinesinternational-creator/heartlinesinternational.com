@@ -5,8 +5,10 @@ export default {
   email: "heartlinesinternational@gmail.com",
   donateUrl: "https://www.zeffy.com/en-US/donation-form/support-heartlines-international",
   instagramUrl: "https://www.instagram.com/heartlinesinternational/",
-  // Member Sign-Up Form (Google Form; replaced the Nov 26 volunteer form on Nov 29, 2026, Jason). Every "Sign up to volunteer" button points here.
-  volunteerFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfWy2EPSy3kyjlxujnf8QHA0F_e0Q6_AJzoqbNR1FI548o6rw/viewform",
+  // Two Google Forms (Jason, Dec 1, 2026). The volunteer form is for everyone who volunteers, once per cycle (it asks how many cards they'll write); its answers land in the "HINT Volunteers and Members" sheet.
+  volunteerFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfemqaa_Wo46r31JPaUs9vHPNzmOIYB_ozrw_F15LiSXa1nqw/viewform",
+  // The Member Sign-Up Form is for anyone who wants to be a member and join a team (also linked on Instagram).
+  memberFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfWy2EPSy3kyjlxujnf8QHA0F_e0Q6_AJzoqbNR1FI548o6rw/viewform",
   // Contact form: FormSubmit emails each message to the address below (no account, no JavaScript).
   // After the first test message, FormSubmit sends an activation email to this inbox; click it once.
   formAction: "https://formsubmit.co/heartlinesinternational@gmail.com",
