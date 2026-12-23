@@ -4,17 +4,19 @@ permalink: get-involved.html
 title: Get Involved · Heartlines International
 description: "Give online or by check to a 501(c)(3) public charity, volunteer to write cards and pack kits, or send us a message. About $5 covers one mother’s kit."
 ---
-<section class="hero"><div class="wrap hero-split">
-<h1>Help us reach the first 100 mothers.</h1>
-<div>
-<p class="lead">Give, volunteer, or spread the word. Every part of a kit, from the iron tablets to the handwritten card, depends on people like you.</p>
-<div class="actions"><a class="btn primary" href="{{ site.donateUrl }}" target="_blank" rel="noopener">Donate<span class="vh"> (opens in a new tab)</span></a><a class="btn ghost" href="#contact">Contact us</a></div>
+{% from "photo.njk" import pic %}
+<section class="hero hero-photo">
+<div class="hero-text">
+<h1>Help us send the next 100 kits.</h1>
+<p class="lead">Give, write a card, or tell a friend.</p>
+<div class="actions"><a class="btn primary" href="{{ site.donateUrl }}" target="_blank" rel="noopener">Donate<span class="vh"> (opens in a new tab)</span></a><a class="btn ghost" href="#volunteer">Volunteer</a></div>
 </div>
-</div></section>
+<div class="hero-img">{{ pic(photos, "kits", "(max-width: 860px) 100vw, 56vw", "", true) }}</div>
+</section>
 
 <section class="ways" id="donate"><div class="wrap">
 <h2>Ways to give</h2>
-<p class="sub">About $5 covers one mother&rsquo;s kit: iron tablets for her pregnancy, two health guides in her language, and a handwritten card.</p>
+<p class="sub">About $5 covers one mother&rsquo;s kit: iron tablets, two health guides, and a handwritten card.</p>
 <div class="give">
 <div class="give-main"><h3>Give online</h3><p>A secure donation page. You can give once or monthly, and 100% of your gift reaches Heartlines International.</p><a class="btn primary" href="{{ site.donateUrl }}" target="_blank" rel="noopener">Donate online<span class="vh"> (opens in a new tab)</span></a><p class="small">Heartlines International is a 501(c)(3) public charity (EIN 42-4681667). Gifts are tax-deductible to the extent allowed by law.</p></div>
 <div class="give-other">
@@ -24,16 +26,23 @@ description: "Give online or by check to a 501(c)(3) public charity, volunteer t
 </div>
 </div></section>
 
-<section id="volunteer"><div class="wrap">
+<section id="volunteer"><div class="wrap split photo-first">
+<figure class="print">{{ pic(photos, "writing", "(max-width: 820px) 90vw, 440px") }}<figcaption>Card writing on November 28.</figcaption></figure>
+<div>
 <h2>Volunteer</h2>
-<p class="sub">Write cards, help pack kits, or join a member team: card writing and kit packing, social media, or fundraising. No experience needed: we train every volunteer, including on writing with cultural sensitivity. Volunteers earn verified service hours: card writing counts as 1 hour for every 4 cards.</p>
-<p class="sub">One short form covers both. Choose Member to join a team, or Card writing to sign up for cards; if you already write cards with us, fill it out again each time you take new cards. We&rsquo;ll email you about the next card-writing session.</p>
-<div class="actions"><a class="btn primary" href="{{ site.volunteerFormUrl }}" target="_blank" rel="noopener">Volunteer or become a member<span class="vh"> (opens in a new tab)</span></a><a class="btn ghost" href="#contact">Ask us a question</a></div>
+<ul class="roles">
+<li><b>Write cards.</b> Every 4 cards count as 1 verified service hour.</li>
+<li><b>Pack kits.</b> Help put guides, cards and envelopes together.</li>
+<li><b>Join a member team.</b> Card writing and kit packing, social media, or fundraising.</li>
+</ul>
+<p class="prose">No experience needed: we train every volunteer, including on writing with cultural sensitivity.</p>
+<p class="prose small">One form covers everything. Choose Member to join a team, or Card writing to sign up for cards, and fill it out again each time you take new cards.</p>
+<div class="actions"><a class="btn primary" href="{{ site.volunteerFormUrl }}" target="_blank" rel="noopener">Volunteer or become a member<span class="vh"> (opens in a new tab)</span></a><a class="textlink" href="#contact">Ask us a question</a></div>
+</div>
 </div></section>
 
 <section id="share"><div class="wrap">
 <h2>Spread the word</h2>
-<p class="sub">Most of our support comes from people telling people. Three easy ways to help:</p>
 <div class="cols3">
 <div><h3>Share our story</h3><p>Send our About page to a friend or post it to your story.</p><a class="btn ghost" href="about.html">Read our story</a></div>
 <div><h3>Follow and share</h3><p>Follow us on Instagram and share a post that means something to you.</p><a class="btn ghost" href="{{ site.instagramUrl }}" target="_blank" rel="noopener">Instagram<span class="vh"> (opens in a new tab)</span></a></div>

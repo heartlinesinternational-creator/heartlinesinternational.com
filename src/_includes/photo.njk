@@ -1,0 +1,5 @@
+{# One photo from photos.js: {{ pic(photos, "kits", "50vw") }}. "eager" is for the photo at the top of a page. #}
+{% macro pic(photos, key, sizes, cls="", eager=false) -%}
+{%- set p = photos[key] -%}
+<img{% if cls %} class="{{ cls }}"{% endif %} src="images/photos/{{ key }}.jpg" srcset="images/photos/{{ key }}.jpg {{ p.w }}w, images/photos/{{ key }}-l.jpg {{ p.lw }}w" sizes="{{ sizes }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+{%- endmacro %}
