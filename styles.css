@@ -104,7 +104,7 @@ p.sub.after-list{margin-top:24px;margin-bottom:0}
 .kit-iron{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
 @media (max-width:760px){.kit{grid-template-columns:1fr;gap:32px}}
 /* the mission: set large, sealed with the sticker from the real kits */
-main > section.mission{background:var(--pink);text-align:center;padding:0 0 72px}
+main > section.mission{background:var(--cream);text-align:center;padding:0 0 72px}
 .mission .wrap{position:relative;padding-top:78px}
 .mission .seal{position:absolute;top:-52px;left:calc(50% - 52px)}
 .mission p{font-family:var(--font-display);font-size:clamp(1.3rem,2.5vw,1.8rem);line-height:1.45;color:var(--navy);max-width:31em;margin:0 auto}
