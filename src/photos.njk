@@ -7,12 +7,7 @@ description: "Photos from our first cycle: student volunteers writing cards, the
 {% from "photo.njk" import pic %}
 <section class="hero photos-hero"><div class="wrap">
 <h1>Photos</h1>
-<p class="lead">Our first cycle, from the first card to the hundredth kit.</p>
-<ul class="covers">
-{% for a in albums -%}
-<li><a href="#{{ a.id }}">{{ pic(photos, a.photos[0], "(max-width: 640px) 34vw, 340px") }}<b>{{ a.title }}</b><span>{{ a.photos.length }} photos</span></a></li>
-{% endfor -%}
-</ul>
+<p class="lead">Writing, packing and shipping our first 100 kits</p>
 </div></section>
 
 {% for a in albums %}
