@@ -5,7 +5,10 @@
 --font-display:"Alegreya",Georgia,"Times New Roman",serif;
 --font-body:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
 --measure:30em;
---r:5px}
+--r:5px;
+/* how far the header and the page-top words sit from the window's edge */
+--edge:24px}
+@media (max-width:860px){:root{--edge:20px}}
 *{box-sizing:border-box;margin:0;padding:0}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 /* links to #contact, #sources and the like stop below the sticky header instead of under it (the header is about 70px, about 100px when its links wrap) */
@@ -27,9 +30,11 @@ img{max-width:100%;height:auto;display:block}
 
 /* header */
 header{background:var(--cream);border-bottom:2px solid var(--pink);position:sticky;top:0;z-index:10}
+header .nav{max-width:none;padding:0 var(--edge)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
 .brand{font-weight:700;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand img{height:40px;width:auto}
+/* the logo file has 13px of blank space on its left */
+.brand img{height:40px;width:auto;margin-left:-13px}
 @media (max-width:420px){.brand span{display:none}}
 .nav-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
@@ -111,11 +116,11 @@ main > section.mission{background:var(--cream);text-align:center;padding:0 0 72p
 @media (max-width:860px){.mission .wrap{padding-top:40px}.mission .seal{position:static;margin:0 auto 18px}}
 @media (max-width:640px){main > section.mission{padding:0 0 52px}}
 /* one photo behind, a row of three in front */
-main > section.making{position:relative;overflow:hidden;background:#cdb08d;padding:72px 0 60px}
-.making-bg{position:absolute;inset:auto 0 0;width:100%;height:170%;object-fit:cover;object-position:65% 100%}
+main > section.making{position:relative;overflow:hidden;background:#e0c8b2;padding:72px 0 60px}
+.making-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .making .wrap{position:relative;z-index:1}
-/* keeps the heading clear of the envelope edges behind it */
-.making::after{content:"";position:absolute;z-index:0;inset:0 0 auto;height:210px;background:linear-gradient(rgba(214,190,160,.94) 45%,rgba(214,190,160,0))}
+/* keeps the heading and the link readable over the photo */
+.making::after{content:"";position:absolute;z-index:0;inset:0;background:linear-gradient(rgba(232,207,186,.93),rgba(232,207,186,.8) 110px,rgba(232,207,186,.18) 240px,rgba(232,207,186,.18) calc(100% - 130px),rgba(232,207,186,.7))}
 .making h2{text-align:center;margin-bottom:28px}
 .making > .wrap > .textlink{display:table;margin:18px auto 0}
 .strip-wrap{position:relative}
@@ -264,8 +269,8 @@ footer .flogo{height:44px;width:auto;margin-bottom:12px;background:var(--cream);
 footer .legal{border-top:1px solid rgba(250,242,220,.2);padding-top:16px;margin-top:10px;opacity:.85}
 
 /* page tops: the photo is the background and fades into navy under large words */
-main > section.hero-photo{position:relative;overflow:hidden;padding:0;background:var(--navy);color:var(--cream);display:flex;align-items:center;min-height:min(680px,calc(100vh - 70px))}
-.hero-text{position:relative;z-index:1;width:100%;max-width:var(--max);margin:0 auto;padding:60px 20px 84px}
+main > section.hero-photo{position:relative;overflow:hidden;padding:0;background:var(--navy);color:var(--cream);display:flex;align-items:flex-end;min-height:min(680px,calc(100vh - 70px))}
+.hero-text{position:relative;z-index:1;width:100%;padding:60px var(--edge) 48px}
 .hero-photo h1{font-size:clamp(2.9rem,6vw,4.9rem);line-height:1.08;max-width:14.5ch;color:var(--cream);margin-bottom:22px}
 .hero-photo p.lead{font-size:1.3rem;line-height:1.5;max-width:21em;color:var(--cream);margin-bottom:26px}
 .hero-photo .meta{color:var(--cream);margin:0}
@@ -281,8 +286,8 @@ main > section.hero-photo{position:relative;overflow:hidden;padding:0;background
 .kit-cost{margin:26px 0 12px;font-size:1.25rem}
 .kit-cost b{font-family:var(--font-display);font-weight:800;font-size:2.2rem;font-variant-numeric:lining-nums;margin-right:4px}
 @media (max-width:860px){
-main > section.hero-photo{align-items:flex-end;min-height:0}
-.hero-text{padding:230px 20px 44px}
+main > section.hero-photo{min-height:0}
+.hero-text{padding:230px var(--edge) 44px}
 .hero-photo p.lead{font-size:1.15rem}
 .hero-img{inset:0 0 auto;width:100%;height:430px;-webkit-mask-image:linear-gradient(#000 88%,transparent 99%);mask-image:linear-gradient(#000 88%,transparent 99%)}
 .hero-img::after{background:linear-gradient(rgba(52,45,71,.08) 20%,rgba(52,45,71,.72) 62%,var(--navy) 99%)}
@@ -307,23 +312,26 @@ main > section.story{background:var(--cream)}
 @media (max-width:820px){.cycle{grid-template-columns:1fr;gap:28px}}
 
 /* home: the first cycle, and Instagram */
-main > section.arrived{padding:0;background:var(--navy);color:var(--cream);display:grid;grid-template-columns:1fr 1fr}
-.arrived-img{position:relative;min-height:480px;overflow:hidden}
+main > section.arrived{padding:0;background:var(--navy);color:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) clamp(400px,34vw,520px)}
+.arrived-img{position:relative;min-height:520px;overflow:hidden}
 .arrived-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .arrived-img img{transform:scale(1.16);transform-origin:42% 80%}
-.arrived-text{align-self:center;padding:56px max(20px,calc((100vw - var(--max))/2 + 20px)) 56px 56px}
+.arrived-text{align-self:center;padding:48px 40px}
 .arrived h2{color:var(--cream);font-size:clamp(1.8rem,3.4vw,2.5rem)}
 .dates{list-style:none;margin:22px 0 28px}
 .dates li{display:grid;grid-template-columns:4.6rem 1fr;gap:14px;padding:9px 0;border-top:1px solid rgba(250,242,220,.22)}
 .dates b{font-family:var(--font-display);color:var(--pink);font-variant-numeric:lining-nums}
 @media (max-width:860px){main > section.arrived{grid-template-columns:1fr}.arrived-img{min-height:0;aspect-ratio:4/3}.arrived-text{padding:40px 20px 48px}}
-.insta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:56px;align-items:center}
-.insta h2{font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.08}
-.insta .sub{font-size:1.35rem;line-height:1.45}
-.insta .btn{font-size:1.15rem;padding:14px 24px}
-.insta-frame{border:1px solid var(--line);border-radius:var(--r);background:#fff;width:100%;max-width:560px;height:var(--h);display:block}
-@media (max-width:900px){.insta-grid{grid-template-columns:1fr;gap:28px}}
-@media (max-width:640px){.insta-frame{height:calc(var(--h) - 62px)}}
+main > section.insta{padding:36px 0}
+.insta-grid{max-width:1240px;display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,800px);gap:48px;align-items:center}
+.insta-box{container-type:inline-size}
+.insta h2{font-size:clamp(2.4rem,4.4vw,3.6rem);line-height:1.08}
+.insta .sub{font-size:1.3rem;line-height:1.45;margin-bottom:22px}
+.insta .btn{font-size:1.1rem;padding:13px 20px}
+/* Instagram's card is its 158px header plus square photos, three to a row, so this height leaves no blank strip */
+.insta-frame{border:1px solid var(--line);border-radius:var(--r);background:#fff;width:100%;height:calc(160px + var(--rows)*100cqw/3);display:block}
+@media (max-width:1000px){.insta-grid{grid-template-columns:1fr;gap:24px}}
+@media (max-width:640px){.insta-frame{height:calc(149px + var(--rows)*100cqw/3)}}
 
 /* photos page: each album in rows that keep every photo's own shape */
 .photos-hero{padding-bottom:48px}
@@ -348,7 +356,7 @@ main > section.arrived{padding:0;background:var(--navy);color:var(--cream);displ
 section{padding:48px 0}
 header{position:static}
 html{scroll-padding-top:0}
-.nav{padding:8px 20px}
+header .nav{padding:8px 20px}
 .nav-right{width:100%;justify-content:space-between;flex-wrap:nowrap}
 .nav ul{gap:2px}
 .nav a.link{display:inline-flex;align-items:center;min-height:44px;padding:0 9px;font-size:.9rem}
@@ -356,7 +364,7 @@ html{scroll-padding-top:0}
 }
 /* the smallest phones (320–375px): keep Home, About, Get Involved and Donate on one row */
 @media (max-width:380px){
-.nav{padding:8px 14px}
+header .nav{padding:8px 14px}
 .nav ul{flex-wrap:nowrap;gap:0}
 .nav a.link{padding:0 7px;font-size:.86rem}
 .btn.sm{padding:0 12px;font-size:.86rem}
