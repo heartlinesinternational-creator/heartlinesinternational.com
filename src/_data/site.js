@@ -5,6 +5,10 @@ export default {
   email: "heartlinesinternational@gmail.com",
   donateUrl: "https://www.zeffy.com/en-US/donation-form/support-heartlines-international",
   instagramUrl: "https://www.instagram.com/heartlinesinternational/",
+  // Instagram's own profile card, shown in a plain frame on the home page (no JavaScript). It can't resize itself:
+  // 338 fits one row of posts. Once there are 4 or more posts, change it to 480 (two rows).
+  instagramEmbedUrl: "https://www.instagram.com/heartlinesinternational/embed/",
+  instagramEmbedHeight: 338,
   // HINT Volunteer Information Form (Google Form; Dec 2, 2026, Jason): one form for new members and for card writers, who fill it out each time they take new cards.
   // It replaced the Member Sign-Up Form (Nov 29) and the Nov 26 volunteer form. Every volunteer button points here.
   volunteerFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfemqaa_Wo46r31JPaUs9vHPNzmOIYB_ozrw_F15LiSXa1nqw/viewform",
@@ -16,8 +20,9 @@ export default {
   // Link previews (texts, Instagram, Facebook): images/share-card.png, 1200x630: the logo, the name, and the home page's "Student-led nonprofit · 501(c)(3) public charity · San Jose, California" line.
   shareImageAlt: "Heartlines International: student-led nonprofit, 501(c)(3) public charity, San Jose, California.",
   nav: [
-    { href: "index.html", label: "Home" },
+    { href: "/", label: "Home" },
     { href: "about.html", label: "About" },
+    { href: "photos.html", label: "Photos" },
     { href: "get-involved.html", label: "Get Involved" },
   ],
 };

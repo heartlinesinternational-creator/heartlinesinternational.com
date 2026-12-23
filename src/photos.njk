@@ -1,0 +1,34 @@
+---
+layout: base.njk
+permalink: photos.html
+title: Photos · Heartlines International
+description: "Photos from our first cycle: student volunteers writing cards, the health guides in Tagalog and English, and the first 100 kits packed for mothers."
+---
+{% from "photo.njk" import pic %}
+<section class="hero photos-hero"><div class="wrap">
+<h1>Photos</h1>
+<p class="lead">Our first cycle, from the first card to the hundredth kit.</p>
+<ul class="covers">
+{% for a in albums -%}
+<li><a href="#{{ a.id }}">{{ pic(photos, a.photos[0], "(max-width: 640px) 34vw, 340px") }}<b>{{ a.title }}</b><span>{{ a.photos.length }} photos</span></a></li>
+{% endfor -%}
+</ul>
+</div></section>
+
+{% for a in albums %}
+<section class="album" id="{{ a.id }}"><div class="wrap">
+<div class="album-h"><h2>{{ a.title }}</h2><p class="when">{{ a.when }}</p><p class="album-t">{{ a.text }}</p></div>
+<ul class="grid">
+{% for k in a.photos -%}
+{% set p = photos[k] -%}
+<li style="--ar:{{ (p.w / p.h) | round(3) }}"><button type="button" popovertarget="p-{{ k }}" aria-label="Enlarge: {{ p.alt }}">{{ pic(photos, k, "(max-width: 640px) 100vw, 50vw") }}</button></li>
+{% endfor -%}
+</ul>
+</div>
+{% for k in a.photos -%}
+<figure class="big" id="p-{{ k }}" popover role="dialog" aria-label="{{ photos[k].caption }}">{{ pic(photos, k, "92vw") }}<figcaption>{{ photos[k].caption }}<button type="button" class="btn light sm" popovertarget="p-{{ k }}" popovertargetaction="hide">Close</button></figcaption></figure>
+{% endfor -%}
+</section>
+{% endfor %}
+
+{% include "cta.njk" %}
