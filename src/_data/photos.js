@@ -19,4 +19,7 @@ export default {
   "english": { w: 766, h: 900, lw: 768, alt: "Packed kits with the English guide, titled Here for You", caption: "The English guides, “Here for You.”" },
   "row": { w: 900, h: 675, lw: 1024, alt: "Two rows of packed kits standing in their sleeves", caption: "Two rows of finished kits." },
   "hundred": { w: 900, h: 855, lw: 1455, alt: "Dozens of packed kits spread across a wooden floor", caption: "Kits for our first cycle, spread across the floor." },
+  "ready": { w: 900, h: 515, lw: 993, alt: "A tray filled with folded guides, ferrous cards and brown envelopes", caption: "Guides, ferrous cards and envelopes, ready to pack." },
+  "iron-card": { w: 512, h: 637, lw: 512, alt: "The ferrous card in Tagalog, with the heading Bakit Mahalaga ang Ferrous", caption: "“Bakit Mahalaga ang Ferrous”: why iron matters." },
+  "card": { w: 900, h: 675, lw: 1800, alt: "A finished handwritten card with a Bible verse and a small bear drawing, beside its floral cover", caption: "A finished card, with a bear for company." },
 };
