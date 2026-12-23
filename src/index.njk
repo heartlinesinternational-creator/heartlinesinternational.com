@@ -23,7 +23,7 @@ title: Heartlines International · 501(c)(3) public charity
 
 {# One photo behind, a row of three in front that swipes. No JavaScript: the arrows are the browser's own ::scroll-button where it has them. #}
 <section class="making">
-{{ pic(photos, "seals", "100vw", "making-bg") }}
+{{ pic(photos, "drawings", "100vw", "making-bg") }}
 <div class="wrap">
 <h2>How a kit comes together</h2>
 <div class="strip-wrap">
@@ -82,7 +82,7 @@ title: Heartlines International · 501(c)(3) public charity
 <p class="sub">Card-writing days, packing, and what comes next</p>
 <a class="btn ghost" href="{{ site.instagramUrl }}" target="_blank" rel="noopener">@heartlinesinternational<span class="vh"> on Instagram (opens in a new tab)</span></a>
 </div>
-<iframe class="insta-frame" style="--h:{{ site.instagramEmbedHeight }}px" src="{{ site.instagramEmbedUrl }}" title="Heartlines International on Instagram" width="560" height="{{ site.instagramEmbedHeight }}" loading="lazy"></iframe>
+<div class="insta-box"><iframe class="insta-frame" style="--rows:{{ site.instagramPostRows }}" src="{{ site.instagramEmbedUrl }}" title="Heartlines International on Instagram" width="760" height="414" loading="lazy"></iframe></div>
 </div></section>
 
 {% include "cta.njk" %}
