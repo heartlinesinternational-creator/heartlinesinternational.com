@@ -5,18 +5,20 @@ title: Photos · Heartlines International
 description: "Photos from our first cycle: student volunteers writing cards, the health guides in Tagalog and English, and the first 100 kits packed for mothers."
 ---
 {% from "photo.njk" import pic %}
-<section class="hero photos-hero"><div class="wrap">
+<section class="hero hero-photo photos-hero">
+<div class="hero-text">
 <h1>Photos</h1>
 <p class="lead">Writing, packing and shipping our first 100 kits</p>
-</div></section>
+</div>
+<div class="hero-img">{{ pic(photos, "supplies", "(max-width: 860px) 100vw, 76vw", "", true) }}</div>
+</section>
 
 {% for a in albums %}
 <section class="album" id="{{ a.id }}"><div class="wrap">
 <div class="album-h"><h2>{{ a.title }}</h2><p class="when">{{ a.when }}</p><p class="album-t">{{ a.text }}</p></div>
 <ul class="grid">
 {% for k in a.photos -%}
-{% set p = photos[k] -%}
-<li style="--ar:{{ (p.w / p.h) | round(3) }}"><button type="button" popovertarget="p-{{ k }}" aria-label="Enlarge: {{ p.alt }}">{{ pic(photos, k, "(max-width: 640px) 100vw, 50vw") }}</button></li>
+<li><button type="button" popovertarget="p-{{ k }}" aria-label="Enlarge: {{ photos[k].alt }}">{{ pic(photos, k, "(max-width: 640px) 50vw, 510px") }}</button><p>{{ photos[k].caption }}</p></li>
 {% endfor -%}
 </ul>
 </div>
