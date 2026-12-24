@@ -9,6 +9,11 @@ description: "Photos from our first cycle: student volunteers writing cards, the
 <div class="hero-text">
 <h1>Photos</h1>
 <p class="lead">Writing, packing and shipping our first 100 kits</p>
+<ul class="album-links">
+{% for a in albums -%}
+<li><a href="#{{ a.id }}">{{ a.title }}</a></li>
+{% endfor -%}
+</ul>
 </div>
 <div class="hero-img">{{ pic(photos, "supplies", "(max-width: 860px) 100vw, 76vw", "", true) }}</div>
 </section>
