@@ -15,9 +15,8 @@ title: Heartlines International · 501(c)(3) public charity
 <div class="hero-img">{{ pic(photos, "kit-close", "(max-width: 860px) 100vw, 76vw", "", true) }}</div>
 </section>
 
-<section class="mission"><div class="wrap">
-<img class="seal" src="images/photos/sticker.jpg" alt="" width="104" height="104">
-<h2>Our mission</h2>
+<section class="mission"><div class="wrap side">
+<div><h2>Our mission</h2><img class="seal" src="images/photos/sticker.jpg" alt="" width="104" height="104"></div>
 <p>Heartlines International nurtures the health, hope, and future of underserved mothers and children around the world &mdash; meeting real community needs through health, education, and mental-health support, so that every mother and child knows they are seen and valued</p>
 </div></section>
 
@@ -25,7 +24,7 @@ title: Heartlines International · 501(c)(3) public charity
 <section class="making">
 {{ pic(photos, "drawings", "100vw", "making-bg") }}
 <div class="wrap">
-<h2>How a kit comes together</h2>
+<div class="making-h"><h2>How a kit comes together</h2><a class="textlink" href="photos.html">See all photos</a></div>
 <div class="strip-wrap">
 <ul class="strip" tabindex="0" aria-label="Photos: how a kit comes together">
 {% for s in making -%}
@@ -33,7 +32,6 @@ title: Heartlines International · 501(c)(3) public charity
 {% endfor -%}
 </ul>
 </div>
-<a class="textlink" href="photos.html">See all photos</a>
 </div></section>
 
 <section class="need"><div class="wrap split">

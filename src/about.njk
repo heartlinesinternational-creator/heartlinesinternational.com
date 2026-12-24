@@ -5,12 +5,15 @@ title: About · Heartlines International
 description: "How two San Jose high school students started Heartlines International, a 501(c)(3) public charity: our story, why iron matters and our founders."
 ---
 {% from "photo.njk" import pic %}
-<section class="hero hero-photo about-hero">
-<div class="hero-text">
+<section class="about-hero">
+<div class="about-words">
 <h1>Two students, <span class="keep">one clinic,</span> <span class="keep">a hundred mothers</span> <span class="keep">at a time</span></h1>
 <p class="lead">Jason Ham and Allison Kim, high school students in San Jose, California, founded Heartlines International in 2026 for mothers who are often overlooked</p>
 </div>
-<div class="hero-img">{{ pic(photos, "table", "(max-width: 860px) 100vw, 76vw", "", true) }}</div>
+<div class="founders">
+<figure><img src="images/team/jason-ham.jpg" alt="Jason Ham" width="640" height="800"><figcaption><b>Jason Ham</b>Co-Founder &amp; Co-President</figcaption></figure>
+<figure><img src="images/team/allison-kim.jpg" alt="Allison Kim" width="640" height="800"><figcaption><b>Allison Kim</b>Co-Founder &amp; Co-President</figcaption></figure>
+</div>
 </section>
 
 <section class="story"><div class="wrap split">
@@ -20,7 +23,7 @@ description: "How two San Jose high school students started Heartlines Internati
 <p class="prose">Anaemia is common and serious in pregnancy,&#8288;<a class="ref" href="#src1" aria-label="Source 1">[1]</a> yet mothers often skip medication they don&rsquo;t see as essential, and the emotional strain of new motherhood often goes unaddressed.&#8288;<a class="ref" href="#src5" aria-label="Source 5">[5]</a> Each kit answers both, with iron, guides and a handwritten card.</p>
 <p class="prose">The Philippines is where our work begins, and it is our focus today. As we grow, we hope to serve mothers and children in other places too.</p>
 </div>
-<figure class="print">{{ pic(photos, "card", "(max-width: 820px) 90vw, 440px") }}<figcaption>A finished card from our first session</figcaption></figure>
+<figure class="print">{{ pic(photos, "kit-close", "(max-width: 820px) 90vw, 460px") }}<figcaption>Packed kits, each with two health guides and a handwritten card</figcaption></figure>
 </div></section>
 
 <section id="why" class="why"><div class="wrap split">
@@ -70,7 +73,7 @@ description: "How two San Jose high school students started Heartlines Internati
 </div></section>
 
 <section class="arrived cycle">
-<div class="arrived-img">{{ pic(photos, "envelopes", "(max-width: 860px) 100vw, 65vw") }}</div>
+<div class="arrived-img">{{ pic(photos, "table", "(max-width: 860px) 100vw, 65vw") }}</div>
 <div class="arrived-text">
 <h2>How a cycle works</h2>
 <p class="cycle-sub">4 cycles a year, planned</p>
@@ -83,27 +86,18 @@ description: "How two San Jose high school students started Heartlines Internati
 </div>
 </section>
 
-<section class="team"><div class="wrap">
-<h2>Our founders</h2>
-<div class="team-grid">
-<div class="founders">
-<div class="founder"><img class="headshot" src="images/team/jason-ham.jpg" alt="Jason Ham" width="640" height="800" loading="lazy"><p class="role">Co-Founder &amp; <span class="nw">Co-President</span></p><h3>Jason Ham</h3></div>
-<div class="founder"><img class="headshot" src="images/team/allison-kim.jpg" alt="Allison Kim" width="640" height="800" loading="lazy"><p class="role">Co-Founder &amp; <span class="nw">Co-President</span></p><h3>Allison Kim</h3></div>
-</div>
-<div class="board">
-<h3 class="minor-h">Board and officers</h3>
-<div class="people">
-<!-- [PLACEHOLDER: Joshua Kim photo] -->
-<div class="person"><img class="avatar" src="images/team/profile-placeholder.svg" alt="" width="72" height="72" loading="lazy"><div><p class="pname">Joshua Kim</p><p class="prole">Secretary &amp; Director</p></div></div>
-<div class="person"><img class="avatar" src="images/team/profile-placeholder.svg" alt="" width="72" height="72" loading="lazy"><div><p class="pname">Hyungjun Ham</p><p class="prole">Chief Financial Officer</p></div></div>
-</div>
-</div>
-</div>
-</div></section>
-
 <section><div class="wrap side">
 <h2>Accountability</h2>
+<div>
 <p class="prose">Heartlines International is a California nonprofit public benefit corporation and a 501(c)(3) public charity recognized by the IRS (EIN 42-4681667). Gifts are tax-deductible to the extent allowed by law. Every dollar is recorded, and supplies are paid for against itemized invoices or receipts.</p>
+<h3 class="minor-h">Board and officers</h3>
+<ul class="roles board">
+<li><b>Jason Ham</b> Co-President &amp; Director</li>
+<li><b>Allison Kim</b> Co-President &amp; Director</li>
+<li><b>Joshua Kim</b> Secretary &amp; Director</li>
+<li><b>Hyungjun Ham</b> Chief Financial Officer</li>
+</ul>
+</div>
 </div></section>
 
 {% include "cta.njk" %}
