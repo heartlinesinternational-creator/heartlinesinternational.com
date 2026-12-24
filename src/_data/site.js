@@ -7,7 +7,7 @@ export default {
   instagramUrl: "https://www.instagram.com/heartlinesinternational/",
   // Instagram's own profile card, shown in a plain frame on the home page (no JavaScript). styles.css works out its height from the rows below.
   instagramEmbedUrl: "https://www.instagram.com/heartlinesinternational/embed/",
-  instagramPostRows: 1, // rows of photos in the Instagram card: set to 2 once the account has 4 or more posts
+  instagramPostRows: 1, // rows of photos in the Instagram card: 1 shows the newest three; set to 2 at 6 or more posts (at 4 or 5 the second row has blank squares)
   // HINT Volunteer Information Form (Google Form; Dec 2, 2026, Jason): one form for new members and for card writers, who fill it out each time they take new cards.
   // It replaced the Member Sign-Up Form (Nov 29) and the Nov 26 volunteer form. Every volunteer button points here.
   volunteerFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfemqaa_Wo46r31JPaUs9vHPNzmOIYB_ozrw_F15LiSXa1nqw/viewform",

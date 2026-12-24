@@ -270,7 +270,8 @@ footer .legal{border-top:1px solid rgba(250,242,220,.2);padding-top:16px;margin-
 
 /* page tops: the photo is the background and fades into navy under large words */
 main > section.hero-photo{position:relative;overflow:hidden;padding:0;background:var(--navy);color:var(--cream);display:flex;align-items:flex-end;min-height:min(680px,calc(100vh - 70px))}
-.hero-text{position:relative;z-index:1;width:100%;padding:60px var(--edge) 48px}
+/* the words sit about 1 cm (38px) in from the logo */
+.hero-text{position:relative;z-index:1;width:100%;padding:60px var(--edge) 48px calc(var(--edge) + 38px)}
 .hero-photo h1{font-size:clamp(2.9rem,6vw,4.9rem);line-height:1.08;max-width:14.5ch;color:var(--cream);margin-bottom:22px}
 .hero-photo p.lead{font-size:1.3rem;line-height:1.5;max-width:21em;color:var(--cream);margin-bottom:26px}
 .hero-photo .meta{color:var(--cream);margin:0}
