@@ -15,9 +15,12 @@ title: Heartlines International · 501(c)(3) public charity
 <div class="hero-img">{{ pic(photos, "writing-close", "(max-width: 860px) 150vw, 76vw", "", true) }}</div>
 </section>
 
-<section class="mission"><div class="wrap side">
+<section class="mission"><div class="wrap split">
+<div>
 <h2>Our mission</h2>
 <p>Heartlines International nurtures the health, hope, and future of underserved mothers and children around the world &mdash; meeting real community needs through health, education, and mental-health support, so that every mother and child knows they are seen and valued.</p>
+</div>
+{% include "map.njk" %}
 </div></section>
 
 {# One photo behind, a row of three in front that swipes. No JavaScript: the arrows are the browser's own ::scroll-button where it has them. #}
