@@ -3,6 +3,7 @@
 export default {
   "table": { w: 900, h: 726, lw: 1800, alt: "Hands around a table covered in cards, envelopes and pens", caption: "Our first card-writing session, around one table" },
   "writing": { w: 900, h: 675, lw: 1800, alt: "A volunteer writing a card with a white pen, with drawings and markers around it", caption: "A volunteer writing a card" },
+  "writing-close": { w: 900, h: 675, lw: 2400, alt: "Close-up of a volunteer writing a card by hand", caption: "A volunteer writing a card, up close" },
   "note": { w: 900, h: 675, lw: 1800, alt: "A volunteer writing in a card next to colored markers and an animal sticker sheet", caption: "Every message is written by hand" },
   "supplies": { w: 900, h: 675, lw: 1800, alt: "A finished handwritten card with a bear drawing, next to colored pencils and animal pictures", caption: "A finished card with a bear drawing" },
   "pencils": { w: 675, h: 900, lw: 1350, alt: "Trays of colored pencils beside sheets of butterflies, rainbows and flowers", caption: "Colored pencils and picture sheets" },
