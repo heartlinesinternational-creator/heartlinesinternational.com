@@ -13,7 +13,7 @@ export default {
   "ferrous": { w: 900, h: 675, lw: 1024, alt: "Folded guides, ferrous cards and brown envelopes lined up in a tray", caption: "Guides, ferrous cards and envelopes, lined up" },
   "seals": { w: 900, h: 766, lw: 1800, alt: "Brown paper envelopes, each closed with a round floral sticker", caption: "Each envelope is closed with a floral sticker" },
   "drawings": { w: 900, h: 520, lw: 2000, alt: "Cards with hand-drawn animals spread across a table", caption: "Cards with hand-drawn animals" },
-  "kit-close": { w: 900, h: 675, lw: 1024, alt: "Packed kits in clear sleeves: a mental health guide, a ferrous card and an envelope", caption: "A packed kit: two guides and a card" },
+  "kit-close": { w: 900, h: 675, lw: 2048, alt: "Packed kits in clear sleeves: a mental health guide, a ferrous card and an envelope", caption: "A packed kit: two guides and a card" },
   "hundred": { w: 900, h: 855, lw: 1455, alt: "Dozens of packed kits spread across a wooden floor", caption: "Kits for our first cycle, spread across the floor" },
   "iron-card": { w: 504, h: 544, lw: 504, alt: "The ferrous card in Tagalog, with the heading Bakit Mahalaga ang Ferrous", caption: "“Bakit Mahalaga ang Ferrous”: why iron matters" },
   "card": { w: 900, h: 675, lw: 1800, alt: "A finished handwritten card with a Bible verse and a small bear drawing, beside its floral cover", caption: "A finished card with a bear drawing" },
